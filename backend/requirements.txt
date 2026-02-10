@@ -5,7 +5,7 @@ cffi==1.15.1
 charset-normalizer==3.2.0
 click==8.1.7
 colorama==0.4.6
-cryptography==41.0.4
+cryptography==46.0.5
 defusedxml==0.7.1
 Django==4.2.5
 django-colorfield==0.10.1
