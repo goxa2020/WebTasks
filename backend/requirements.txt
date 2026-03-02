@@ -7,7 +7,7 @@ click==8.1.7
 colorama==0.4.6
 cryptography==41.0.4
 defusedxml==0.7.1
-Django==4.2.5
+Django==4.2.28
 django-colorfield==0.10.1
 django-templated-mail==1.1.1
 djangorestframework==3.14.0
